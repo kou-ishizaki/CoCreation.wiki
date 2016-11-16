@@ -1,0 +1,1 @@
+[MashupAwardsAPI群](http://hacklog.jp/apis?order=category&category=&award_id=12&q=)
