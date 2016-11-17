@@ -10,5 +10,7 @@
 ***
 ## さくらクラウド
 [さくらクラウドのマニュアル](https://help.sakura.ad.jp/hc/ja/sections/201976002)
+
 [コントロールパネルをさわってみよう](http://knowledge.sakura.ad.jp/beginner/1107/)
+
 [サーバを作ってみよう](http://knowledge.sakura.ad.jp/beginner/1126/)
