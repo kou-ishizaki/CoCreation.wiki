@@ -14,3 +14,9 @@
 [コントロールパネルをさわってみよう](http://knowledge.sakura.ad.jp/beginner/1107/)
 
 [サーバを作ってみよう](http://knowledge.sakura.ad.jp/beginner/1126/)
+
+[サーバを拡張しよう](http://knowledge.sakura.ad.jp/beginner/1220/)
+
+[スイッチをつかってローカルネットワークを構築してみよう](http://knowledge.sakura.ad.jp/beginner/1272/)
+
+[ルータ＋スイッチを使ったネットワークを構築してみよう](http://knowledge.sakura.ad.jp/beginner/1343/)
