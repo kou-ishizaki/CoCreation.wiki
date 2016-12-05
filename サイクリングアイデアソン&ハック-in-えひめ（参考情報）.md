@@ -6,6 +6,9 @@
 ## 愛媛県オープンデータ
 [愛媛県オープンデータサイト（試行版）](http://www.pref.ehime.jp/opendata/)
 ***
+## 松山市オープンデータ
+[松山市オープンデータサイト](https://www.city.matsuyama.ehime.jp/shisei/opendata/top.html)
+***
 ## 地域統計データ
 [RESAS(地域経済分析システム)](https://opendata.resas-portal.go.jp)
 ***
